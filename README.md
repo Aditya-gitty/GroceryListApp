@@ -15,7 +15,8 @@ You can add items, mark them for deletion, and all data is saved locally using *
 ---
 
 ## 📸 Screenshots
-*(Add your app screenshots here after running it on your device)*
+<img width="1303" height="939" alt="image" src="https://github.com/user-attachments/assets/9a64b519-1460-4159-9282-98a6e1044cd9" />
+
 
 ---
 
