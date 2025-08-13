@@ -16,6 +16,8 @@ You can add items, mark them for deletion, and all data is saved locally using *
 
 ## 📸 Screenshots
 <img width="1303" height="939" alt="image" src="https://github.com/user-attachments/assets/9a64b519-1460-4159-9282-98a6e1044cd9" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/fafdd02f-1c14-43b6-abea-f5153ba0b8ac" />
+
 
 
 ---
